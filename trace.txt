@@ -1,0 +1,1243 @@
+core.dll: \\?\C:\KS_Work\Game\bin\core.dll
+Handa na (17 breakpoint). Pindutin ang Start game, tapos Ctrl+C dito.
+[DevWarning] Binding uncached material "__lobbybackground", artificially incrementing refcount
+[DevMsg] Loading virtual model for player/m_uniform_default.mdl
+[Stage] Load of models/player/m_uniform_default.mdl took 7.963 msec
+[Stage] Load of models/weapons/w_snip_awp2.mdl took 0.394 msec
+[Stage] Load of models/player/m_head.mdl took 2.920 msec
+[Stage] Load of models/player/head_boonie.mdl took 0.306 msec
+[Stage] Load of models/player/ulgool_gasmask_a.mdl took 0.319 msec
+[DevWarning] Binding uncached material "__lobbybackground", artificially incrementing refcount
+*** CLIENT DISCONNECT *** tinawag mula: core+0x8e6a0, core+0x49fa4, core+0xcfb27, core+0x154be, core+0x48c9e, core+0x49511, core+0x54e9b, core+0x5503e, core+0x550e4, core+0xa017d, core+0x9feca, core+0x9ee36
+[DevMsg]  0:Stopped sound *#music\sting_gameroom.mp3
+[DevMsg]  1:Stopped sound ui\button_click.wav
+[DevMsg]  2:Stopped sound ui\count_last.wav
+[Msg] Network: IP 192.168.100.12, mode MP, dedicated No, ports 27015 SV / 27005 CL
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0280 seconds
+[Stage] Load of maps/ks_panel.bsp took 43.777 msec
+[Stage] CClientState::SetSignonState: start 1
+[Stage] CClientState::SetSignonState: end 1
+[ConMsg] Connecting to 127.0.0.2:27115 ...
+[Stage] SendConnectPacket
+[Stage] CBaseClientState::FullConnect
+[Stage] CClientState::SetSignonState: start 2
+[Stage] CClientState::SetSignonState: end 2
+[ConMsg] Connected to 127.0.0.2:27115
+[Stage]  CBaseClient::ProcessServerInfo
+[DevMsg] FCVAR_CHEAT cvars reverted to defaults.
+[ConMsg] Server didn't specify a gamedir, assuming no change
+[Stage]  CBaseClient::ProcessServerInfo(done)
+[DevWarning] material "vgui/hud/autoaim" not found.
+[Msg] --- Missing Vgui material vgui/hud/autoaim
+[Msg] --- Missing Vgui material vgui/hud/xbox_reticle
+[Stage]  CBaseClient::ProcessCreateStringTable(downloadables)
+[Stage]  CBaseClient::ProcessCreateStringTable(downloadables)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(modelprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(modelprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(soundprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(soundprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(decalprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(decalprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(genericprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(genericprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(lightstyles)
+[Stage]  CBaseClient::ProcessCreateStringTable(lightstyles)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(userinfo)
+[Stage]  CBaseClient::ProcessCreateStringTable(userinfo)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(GameRulesCreation)
+[Stage]  CBaseClient::ProcessCreateStringTable(GameRulesCreation)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(instancebaseline)
+[Stage]  CBaseClient::ProcessCreateStringTable(instancebaseline)-done
+[Stage] CClientState::SetSignonState: start 3
+[Msg] No pure server whitelist. sv_pure = 0
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Warning] env_cubemap used on world geometry without rebuilding map. . ignoring: st_tile/tile_floor03_subway
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0800 seconds
+[Stage] Load of maps/tdm_hommage-dust2.bsp took 81.695 msec
+[ConDMsg] Initializing renderer...
+[Stage] R_LevelInit: Start
+[DevWarning] material "skybox/sky_urb01rt" not found.
+[ConDMsg] Unable to load sky sky_urb01
+[Stage] UnserializeStaticProps - start
+[Stage] UnserializeModelDict
+[Stage] Load of models/st_props/gotic/static_trash basket003.mdl took 3.481 msec
+[Stage] Load of models/st_props/missile_stome/static_cratebig001.mdl took 1.830 msec
+[Stage] Load of models/st_props/the_frontier/static_toolbox001.mdl took 0.610 msec
+[Stage] Load of models/st_props/missile_stome/static_woodbox001.mdl took 0.715 msec
+[Stage] Load of models/st_props/the_frontier/static_woodbox.mdl took 0.664 msec
+[Stage] Load of models/st_props/frigiliana/static_carbreak001.mdl took 2.265 msec
+[Stage] Load of models/st_props/oldbrick/static_woodcart001.mdl took 0.548 msec
+[Stage] Load of models/st_props/gotic/static_streetlamp002.mdl took 0.577 msec
+[Stage] Load of models/st_props/forest/static_tree016.mdl took 1.393 msec
+[Stage] Load of models/st_props/middle_east/static_boxwrap001.mdl took 1.187 msec
+[Stage] Load of models/st_props/middle_east/static_boxwrap002.mdl took 0.381 msec
+[Stage] Load of models/st_props/gotic/static_barricade001.mdl took 0.697 msec
+[Stage] Load of models/st_props/gotic/static_streetlamp001.mdl took 0.865 msec
+[Stage] Load of models/st_props/gotic/static_distributor001.mdl took 0.511 msec
+[Stage] Load of models/st_props/gotic/static_distributor002.mdl took 0.469 msec
+[Stage] Load of models/st_props/middle_east/static_fiat001_breack.mdl took 1.778 msec
+[Stage] Load of models/st_props/missile_stome/static_light003.mdl took 1.686 msec
+[Stage] Load of models/st_props/middle_east/static_bus001.mdl took 2.178 msec
+[Stage] Load of models/st_props/middle_east/static_cbox001.mdl took 0.951 msec
+[Stage] UnserializeLeafList
+[Stage] UnserializeModels
+[Stage] UnserializeStaticProps - end
+[Stage] R_LevelInit: Finish
+[DevMsg] Couldn't find customization file 'materials/decals/spraylogo.vtf'.
+[DevMsg] Couldn't find customization file 'sound/player/jingle.wav'.
+[Stage] CClientState::SetSignonState: start 4
+[Stage] CClientState::SetSignonState: end 4
+[Stage] CClientState::SetSignonState: start 5
+[Stage] LevelInitPreEntity: start
+[Msg] --- Missing Vgui material sprites/radar_trans
+[DevWarning] material "st_overviews/tdm_city_radar" not found.
+[Msg] --- Missing Vgui material ST_overviews/tdm_city_radar
+[Stage] Load of sprites/ar2_muzzle1.vmt took 0.663 msec
+[Stage] Load of sprites/muzzleflash4.vmt took 0.411 msec
+[Stage] Load of sprites/ar2_muzzle1b.vmt took 1.121 msec
+[Stage] Load of sprites/ar2_muzzle2b.vmt took 0.545 msec
+[Stage] Load of sprites/ar2_muzzle3b.vmt took 0.455 msec
+[Stage] Load of sprites/ar2_muzzle4b.vmt took 0.139 msec
+[Stage] Load of effects/combinemuzzle1.vmt took 0.279 msec
+[Stage] Load of effects/combinemuzzle2.vmt took 0.242 msec
+[Stage] Load of models/weapons/shell.mdl took 1.248 msec
+[Stage] Load of models/weapons/rifleshell.mdl took 1.165 msec
+[Stage] Load of models/weapons/shotgun_shell.mdl took 0.690 msec
+[Stage] Load of models/Shells/shell_9mm.mdl took 0.702 msec
+[Stage] Load of models/Shells/shell_57.mdl took 0.467 msec
+[Stage] Load of models/Shells/shell_12gauge.mdl took 0.446 msec
+[Stage] Load of models/Shells/shell_556.mdl took 0.444 msec
+[Stage] Load of models/Shells/shell_762nato.mdl took 0.500 msec
+[Stage] Load of models/Shells/shell_338mag.mdl took 0.438 msec
+[Stage] LevelInitPreEntity: end
+[Stage] CClientState::SetSignonState: end 5
+[Stage] CClientState::SetSignonState: start 6
+[Stage] CStaticPropMgr::PrecacheLighting - start
+[Stage] CStaticPropMgr::PrecacheLighting - end
+[DevMsg] Set Gravity 800.0 (0.250 tolerance)
+[Stage] Sound Loading time 0.0015
+[Stage] Model Loading time 0.1726
+[Stage]   Model Loading time studio 0.0407
+[Stage]     Model Loading time GetVCollide 0.0010 -sync
+[Stage]     Model Loading time GetVCollide 0.0006 -async
+[Stage]     Model Loading time GetVirtualModel 0.0000
+[Stage]     Model loading time Mod_GetModelMaterials only 0.0095
+[Stage]   Model Loading time world 0.1279
+[Stage]   Model Loading time sprites 0.0038
+[Stage]   Model Loading time meshes 0.0000
+[Stage] *** Map Load Complete
+[Stage] CClientState::SetSignonState: end 6
+[ConMsg] Redownloading all lightmaps
+[DevMsg] R_RedownloadAllLightmaps took 43.604 msec!
+*** CLIENT DISCONNECT *** tinawag mula: core+0x8e6a0, core+0x49fd9, core+0x154be, core+0x48c9e, core+0x49511, core+0x54e9b, core+0x5503e, core+0x550e4, core+0xa017d, core+0x9feca, core+0x9ee36, core+0x9faf2
+[DevMsg]  0:Stopped sound ui\button_click.wav
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0297 seconds
+[Stage] Load of maps/ks_panel.bsp took 36.767 msec
+[DevWarning] Binding uncached material "__lobbybackground", artificially incrementing refcount
+[DevMsg] Loading virtual model for player/m_uniform_default.mdl
+[Stage] Load of models/player/m_uniform_default.mdl took 25.446 msec
+[Stage] Load of models/weapons/w_snip_awp2.mdl took 2.593 msec
+[Stage] Load of models/player/m_head.mdl took 26.110 msec
+[Stage] Load of models/player/head_boonie.mdl took 1.579 msec
+[Stage] Load of models/player/ulgool_gasmask_a.mdl took 1.890 msec
+*** CLIENT DISCONNECT *** tinawag mula: core+0x8e6a0, core+0x49fa4, core+0xcfb27, core+0x154be, core+0x48c9e, core+0x49511, core+0x54e9b, core+0x5503e, core+0x550e4, core+0xa017d, core+0x9feca, core+0x9ee36
+[DevMsg]  0:Stopped sound *#music\sting_gameroom3.mp3
+[DevMsg]  1:Stopped sound ui\button_click.wav
+[DevMsg]  2:Stopped sound ui\count_last.wav
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0212 seconds
+[Stage] Load of maps/ks_panel.bsp took 26.989 msec
+[Stage] CClientState::SetSignonState: start 1
+[Stage] CClientState::SetSignonState: end 1
+[ConMsg] Connecting to 127.0.0.2:27115 ...
+[Stage] SendConnectPacket
+[Stage] CBaseClientState::FullConnect
+[Stage] CClientState::SetSignonState: start 2
+[Stage] CClientState::SetSignonState: end 2
+[ConMsg] Connected to 127.0.0.2:27115
+[Stage]  CBaseClient::ProcessServerInfo
+[DevMsg] FCVAR_CHEAT cvars reverted to defaults.
+[ConMsg] Server didn't specify a gamedir, assuming no change
+[Stage]  CBaseClient::ProcessServerInfo(done)
+[Msg] --- Missing Vgui material vgui/hud/autoaim
+[Msg] --- Missing Vgui material vgui/hud/xbox_reticle
+[Stage]  CBaseClient::ProcessCreateStringTable(downloadables)
+[Stage]  CBaseClient::ProcessCreateStringTable(downloadables)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(modelprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(modelprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(soundprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(soundprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(decalprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(decalprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(genericprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(genericprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(lightstyles)
+[Stage]  CBaseClient::ProcessCreateStringTable(lightstyles)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(userinfo)
+[Stage]  CBaseClient::ProcessCreateStringTable(userinfo)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(GameRulesCreation)
+[Stage]  CBaseClient::ProcessCreateStringTable(GameRulesCreation)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(instancebaseline)
+[Stage]  CBaseClient::ProcessCreateStringTable(instancebaseline)-done
+[Stage] CClientState::SetSignonState: start 3
+[Msg] No pure server whitelist. sv_pure = 0
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Warning] env_cubemap used on world geometry without rebuilding map. . ignoring: st_tile/tile_floor03_subway
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0619 seconds
+[Stage] Load of maps/tdm_hommage-dust2.bsp took 64.052 msec
+[ConDMsg] Initializing renderer...
+[Stage] R_LevelInit: Start
+[ConDMsg] Unable to load sky sky_urb01
+[Stage] UnserializeStaticProps - start
+[Stage] UnserializeModelDict
+[Stage] Load of models/st_props/gotic/static_trash basket003.mdl took 5.314 msec
+[Stage] Load of models/st_props/missile_stome/static_cratebig001.mdl took 1.347 msec
+[Stage] Load of models/st_props/the_frontier/static_toolbox001.mdl took 0.605 msec
+[Stage] Load of models/st_props/missile_stome/static_woodbox001.mdl took 0.687 msec
+[Stage] Load of models/st_props/the_frontier/static_woodbox.mdl took 0.563 msec
+[Stage] Load of models/st_props/frigiliana/static_carbreak001.mdl took 1.991 msec
+[Stage] Load of models/st_props/oldbrick/static_woodcart001.mdl took 0.557 msec
+[Stage] Load of models/st_props/gotic/static_streetlamp002.mdl took 0.561 msec
+[Stage] Load of models/st_props/forest/static_tree016.mdl took 1.293 msec
+[Stage] Load of models/st_props/middle_east/static_boxwrap001.mdl took 1.137 msec
+[Stage] Load of models/st_props/middle_east/static_boxwrap002.mdl took 0.337 msec
+[Stage] Load of models/st_props/gotic/static_barricade001.mdl took 0.793 msec
+[Stage] Load of models/st_props/gotic/static_streetlamp001.mdl took 0.852 msec
+[Stage] Load of models/st_props/gotic/static_distributor001.mdl took 0.499 msec
+[Stage] Load of models/st_props/gotic/static_distributor002.mdl took 0.415 msec
+[Stage] Load of models/st_props/middle_east/static_fiat001_breack.mdl took 1.443 msec
+[Stage] Load of models/st_props/missile_stome/static_light003.mdl took 1.275 msec
+[Stage] Load of models/st_props/middle_east/static_bus001.mdl took 2.249 msec
+[Stage] Load of models/st_props/middle_east/static_cbox001.mdl took 1.047 msec
+[Stage] UnserializeLeafList
+[Stage] UnserializeModels
+[Stage] UnserializeStaticProps - end
+[Stage] R_LevelInit: Finish
+[DevMsg] Couldn't find customization file 'materials/decals/spraylogo.vtf'.
+[DevMsg] Couldn't find customization file 'sound/player/jingle.wav'.
+[Stage] CClientState::SetSignonState: start 4
+[Stage] CClientState::SetSignonState: end 4
+[Stage] CClientState::SetSignonState: start 5
+[Stage] LevelInitPreEntity: start
+[Msg] --- Missing Vgui material sprites/radar_trans
+[Msg] --- Missing Vgui material ST_overviews/tdm_city_radar
+[Stage] Load of sprites/ar2_muzzle1.vmt took 0.695 msec
+[Stage] Load of sprites/muzzleflash4.vmt took 0.406 msec
+[Stage] Load of sprites/ar2_muzzle1b.vmt took 0.777 msec
+[Stage] Load of sprites/ar2_muzzle2b.vmt took 0.518 msec
+[Stage] Load of sprites/ar2_muzzle3b.vmt took 0.536 msec
+[Stage] Load of sprites/ar2_muzzle4b.vmt took 0.148 msec
+[Stage] Load of effects/combinemuzzle1.vmt took 0.324 msec
+[Stage] Load of effects/combinemuzzle2.vmt took 0.241 msec
+[Stage] Load of models/weapons/shell.mdl took 1.167 msec
+[Stage] Load of models/weapons/rifleshell.mdl took 1.143 msec
+[Stage] Load of models/weapons/shotgun_shell.mdl took 0.782 msec
+[Stage] Load of models/Shells/shell_9mm.mdl took 0.438 msec
+[Stage] Load of models/Shells/shell_57.mdl took 0.409 msec
+[Stage] Load of models/Shells/shell_12gauge.mdl took 0.563 msec
+[Stage] Load of models/Shells/shell_556.mdl took 0.517 msec
+[Stage] Load of models/Shells/shell_762nato.mdl took 0.428 msec
+[Stage] Load of models/Shells/shell_338mag.mdl took 0.397 msec
+[Stage] LevelInitPreEntity: end
+[Stage] CClientState::SetSignonState: end 5
+[Stage] CClientState::SetSignonState: start 6
+[Stage] CStaticPropMgr::PrecacheLighting - start
+[Stage] CStaticPropMgr::PrecacheLighting - end
+[DevMsg] Set Gravity 800.0 (0.250 tolerance)
+[Stage] Sound Loading time 0.0018
+[Stage] Model Loading time 0.3905
+[Stage]   Model Loading time studio 0.1270
+[Stage]     Model Loading time GetVCollide 0.0027 -sync
+[Stage]     Model Loading time GetVCollide 0.0006 -async
+[Stage]     Model Loading time GetVirtualModel 0.0000
+[Stage]     Model loading time Mod_GetModelMaterials only 0.0118
+[Stage]   Model Loading time world 0.2557
+[Stage]   Model Loading time sprites 0.0075
+[Stage]   Model Loading time meshes 0.0000
+[Stage] *** Map Load Complete
+[Stage] CClientState::SetSignonState: end 6
+[ConMsg] Redownloading all lightmaps
+[DevMsg] R_RedownloadAllLightmaps took 52.592 msec!
+*** CLIENT DISCONNECT *** tinawag mula: core+0x8e6a0, core+0x49fd9, core+0x154be, core+0x48c9e, core+0x49511, core+0x54e9b, core+0x5503e, core+0x550e4, core+0xa017d, core+0x9feca, core+0x9ee36, core+0x9faf2
+[DevMsg]  0:Stopped sound ui\button_click.wav
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0508 seconds
+[Stage] Load of maps/ks_panel.bsp took 58.965 msec
+[DevWarning] Binding uncached material "__lobbybackground", artificially incrementing refcount
+[DevMsg] Loading virtual model for player/m_uniform_default.mdl
+[Stage] Load of models/player/m_uniform_default.mdl took 25.442 msec
+[Stage] Load of models/weapons/w_snip_awp2.mdl took 2.673 msec
+[Stage] Load of models/player/m_head.mdl took 25.896 msec
+[Stage] Load of models/player/head_boonie.mdl took 1.518 msec
+[Stage] Load of models/player/ulgool_gasmask_a.mdl took 2.110 msec
+[DevWarning] Binding uncached material "__lobbybackground", artificially incrementing refcount
+[DevWarning] Binding uncached material "__lobbybackground", artificially incrementing refcount
+*** CLIENT DISCONNECT *** tinawag mula: core+0x8e6a0, core+0x49fa4, core+0xcfb27, core+0x154be, core+0x48c9e, core+0x49511, core+0x54e9b, core+0x5503e, core+0x550e4, core+0xa017d, core+0x9feca, core+0x9ee36
+[DevMsg]  0:Stopped sound *#music\sting_gameroom3.mp3
+[DevMsg]  1:Stopped sound ui\button_click.wav
+[DevMsg]  2:Stopped sound ui\count_last.wav
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0223 seconds
+[Stage] Load of maps/ks_panel.bsp took 30.378 msec
+[Stage] CClientState::SetSignonState: start 1
+[Stage] CClientState::SetSignonState: end 1
+[ConMsg] Connecting to 127.0.0.2:27115 ...
+[Stage] SendConnectPacket
+[Stage] CBaseClientState::FullConnect
+[Stage] CClientState::SetSignonState: start 2
+[Stage] CClientState::SetSignonState: end 2
+[ConMsg] Connected to 127.0.0.2:27115
+[Stage]  CBaseClient::ProcessServerInfo
+[DevMsg] FCVAR_CHEAT cvars reverted to defaults.
+[ConMsg] Server didn't specify a gamedir, assuming no change
+[Stage]  CBaseClient::ProcessServerInfo(done)
+[Msg] --- Missing Vgui material vgui/hud/autoaim
+[Msg] --- Missing Vgui material vgui/hud/xbox_reticle
+[Stage]  CBaseClient::ProcessCreateStringTable(downloadables)
+[Stage]  CBaseClient::ProcessCreateStringTable(downloadables)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(modelprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(modelprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(soundprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(soundprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(decalprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(decalprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(genericprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(genericprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(lightstyles)
+[Stage]  CBaseClient::ProcessCreateStringTable(lightstyles)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(userinfo)
+[Stage]  CBaseClient::ProcessCreateStringTable(userinfo)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(GameRulesCreation)
+[Stage]  CBaseClient::ProcessCreateStringTable(GameRulesCreation)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(instancebaseline)
+[Stage]  CBaseClient::ProcessCreateStringTable(instancebaseline)-done
+[Stage] CClientState::SetSignonState: start 3
+[Msg] No pure server whitelist. sv_pure = 0
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Warning] env_cubemap used on world geometry without rebuilding map. . ignoring: st_tile/tile_floor03_subway
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0524 seconds
+[Stage] Load of maps/tdm_hommage-dust2.bsp took 54.287 msec
+[ConDMsg] Initializing renderer...
+[Stage] R_LevelInit: Start
+[ConDMsg] Unable to load sky sky_urb01
+[Stage] UnserializeStaticProps - start
+[Stage] UnserializeModelDict
+[Stage] Load of models/st_props/gotic/static_trash basket003.mdl took 4.627 msec
+[Stage] Load of models/st_props/missile_stome/static_cratebig001.mdl took 1.239 msec
+[Stage] Load of models/st_props/the_frontier/static_toolbox001.mdl took 0.556 msec
+[Stage] Load of models/st_props/missile_stome/static_woodbox001.mdl took 0.667 msec
+[Stage] Load of models/st_props/the_frontier/static_woodbox.mdl took 0.534 msec
+[Stage] Load of models/st_props/frigiliana/static_carbreak001.mdl took 2.108 msec
+[Stage] Load of models/st_props/oldbrick/static_woodcart001.mdl took 0.600 msec
+[Stage] Load of models/st_props/gotic/static_streetlamp002.mdl took 0.653 msec
+[Stage] Load of models/st_props/forest/static_tree016.mdl took 1.313 msec
+[Stage] Load of models/st_props/middle_east/static_boxwrap001.mdl took 1.071 msec
+[Stage] Load of models/st_props/middle_east/static_boxwrap002.mdl took 0.320 msec
+[Stage] Load of models/st_props/gotic/static_barricade001.mdl took 0.646 msec
+[Stage] Load of models/st_props/gotic/static_streetlamp001.mdl took 0.842 msec
+[Stage] Load of models/st_props/gotic/static_distributor001.mdl took 0.476 msec
+[Stage] Load of models/st_props/gotic/static_distributor002.mdl took 0.399 msec
+[Stage] Load of models/st_props/middle_east/static_fiat001_breack.mdl took 1.560 msec
+[Stage] Load of models/st_props/missile_stome/static_light003.mdl took 1.357 msec
+[Stage] Load of models/st_props/middle_east/static_bus001.mdl took 2.393 msec
+[Stage] Load of models/st_props/middle_east/static_cbox001.mdl took 0.941 msec
+[Stage] UnserializeLeafList
+[Stage] UnserializeModels
+[Stage] UnserializeStaticProps - end
+[Stage] R_LevelInit: Finish
+[DevMsg] Couldn't find customization file 'materials/decals/spraylogo.vtf'.
+[DevMsg] Couldn't find customization file 'sound/player/jingle.wav'.
+[Stage] CClientState::SetSignonState: start 4
+[Stage] CClientState::SetSignonState: end 4
+[Stage] CClientState::SetSignonState: start 5
+[Stage] LevelInitPreEntity: start
+[Msg] --- Missing Vgui material sprites/radar_trans
+[Msg] --- Missing Vgui material ST_overviews/tdm_city_radar
+[Stage] Load of sprites/ar2_muzzle1.vmt took 0.900 msec
+[Stage] Load of sprites/muzzleflash4.vmt took 0.440 msec
+[Stage] Load of sprites/ar2_muzzle1b.vmt took 0.807 msec
+[Stage] Load of sprites/ar2_muzzle2b.vmt took 0.438 msec
+[Stage] Load of sprites/ar2_muzzle3b.vmt took 0.521 msec
+[Stage] Load of sprites/ar2_muzzle4b.vmt took 0.125 msec
+[Stage] Load of effects/combinemuzzle1.vmt took 0.315 msec
+[Stage] Load of effects/combinemuzzle2.vmt took 0.303 msec
+[Stage] Load of models/weapons/shell.mdl took 1.225 msec
+[Stage] Load of models/weapons/rifleshell.mdl took 1.196 msec
+[Stage] Load of models/weapons/shotgun_shell.mdl took 1.106 msec
+[Stage] Load of models/Shells/shell_9mm.mdl took 0.433 msec
+[Stage] Load of models/Shells/shell_57.mdl took 0.417 msec
+[Stage] Load of models/Shells/shell_12gauge.mdl took 0.419 msec
+[Stage] Load of models/Shells/shell_556.mdl took 0.512 msec
+[Stage] Load of models/Shells/shell_762nato.mdl took 0.496 msec
+[Stage] Load of models/Shells/shell_338mag.mdl took 0.402 msec
+[Stage] LevelInitPreEntity: end
+[Stage] CClientState::SetSignonState: end 5
+[Stage] CClientState::SetSignonState: start 6
+[Stage] CStaticPropMgr::PrecacheLighting - start
+[Stage] CStaticPropMgr::PrecacheLighting - end
+[DevMsg] Set Gravity 800.0 (0.250 tolerance)
+[Stage] Sound Loading time 0.0022
+[Stage] Model Loading time 0.6241
+[Stage]   Model Loading time studio 0.2131
+[Stage]     Model Loading time GetVCollide 0.0046 -sync
+[Stage]     Model Loading time GetVCollide 0.0006 -async
+[Stage]     Model Loading time GetVirtualModel 0.0000
+[Stage]     Model loading time Mod_GetModelMaterials only 0.0142
+[Stage]   Model Loading time world 0.3994
+[Stage]   Model Loading time sprites 0.0113
+[Stage]   Model Loading time meshes 0.0000
+[Stage] *** Map Load Complete
+[Stage] CClientState::SetSignonState: end 6
+[ConMsg] Redownloading all lightmaps
+[DevMsg] R_RedownloadAllLightmaps took 70.249 msec!
+*** CLIENT DISCONNECT *** tinawag mula: core+0x8e6a0, core+0x49fd9, core+0x154be, core+0x48c9e, core+0x49511, core+0x54e9b, core+0x5503e, core+0x550e4, core+0xa017d, core+0x9feca, core+0x9ee36, core+0x9faf2
+[DevMsg]  0:Stopped sound ui\button_click.wav
+[Warning] Using 'steambeta1:27013' CSER server!
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0312 seconds
+[Stage] Load of maps/ks_panel.bsp took 38.517 msec
+[DevWarning] Binding uncached material "__lobbybackground", artificially incrementing refcount
+[DevMsg] Loading virtual model for player/m_uniform_default.mdl
+[Stage] Load of models/player/m_uniform_default.mdl took 31.232 msec
+[Stage] Load of models/weapons/w_snip_awp2.mdl took 2.998 msec
+[Stage] Load of models/player/m_head.mdl took 24.689 msec
+[Stage] Load of models/player/head_boonie.mdl took 1.438 msec
+[Stage] Load of models/player/ulgool_gasmask_a.mdl took 2.041 msec
+*** CLIENT DISCONNECT *** tinawag mula: core+0x8e6a0, core+0x49fa4, core+0xcfb27, core+0x154be, core+0x48c9e, core+0x49511, core+0x54e9b, core+0x5503e, core+0x550e4, core+0xa017d, core+0x9feca, core+0x9ee36
+[DevMsg]  0:Stopped sound *#music\sting_gameroom3.mp3
+[DevMsg]  1:Stopped sound ui\button_click.wav
+[DevMsg]  2:Stopped sound ui\count_last.wav
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0195 seconds
+[Stage] Load of maps/ks_panel.bsp took 28.497 msec
+[Stage] CClientState::SetSignonState: start 1
+[Stage] CClientState::SetSignonState: end 1
+[ConMsg] Connecting to 127.0.0.2:27115 ...
+[Stage] SendConnectPacket
+[Stage] CBaseClientState::FullConnect
+[Stage] CClientState::SetSignonState: start 2
+[Stage] CClientState::SetSignonState: end 2
+[ConMsg] Connected to 127.0.0.2:27115
+[Stage]  CBaseClient::ProcessServerInfo
+[DevMsg] FCVAR_CHEAT cvars reverted to defaults.
+[ConMsg] Server didn't specify a gamedir, assuming no change
+[Stage]  CBaseClient::ProcessServerInfo(done)
+[Msg] --- Missing Vgui material vgui/hud/autoaim
+[Msg] --- Missing Vgui material vgui/hud/xbox_reticle
+[Stage]  CBaseClient::ProcessCreateStringTable(downloadables)
+[Stage]  CBaseClient::ProcessCreateStringTable(downloadables)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(modelprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(modelprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(soundprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(soundprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(decalprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(decalprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(genericprecache)
+[Stage]  CBaseClient::ProcessCreateStringTable(genericprecache)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(lightstyles)
+[Stage]  CBaseClient::ProcessCreateStringTable(lightstyles)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(userinfo)
+[Stage]  CBaseClient::ProcessCreateStringTable(userinfo)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(GameRulesCreation)
+[Stage]  CBaseClient::ProcessCreateStringTable(GameRulesCreation)-done
+[Stage]  CBaseClient::ProcessCreateStringTable(instancebaseline)
+[Stage]  CBaseClient::ProcessCreateStringTable(instancebaseline)-done
+[Stage] CClientState::SetSignonState: start 3
+[Msg] No pure server whitelist. sv_pure = 0
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Warning] env_cubemap used on world geometry without rebuilding map. . ignoring: st_tile/tile_floor03_subway
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0502 seconds
+[Stage] Load of maps/tdm_hommage-dust2.bsp took 51.535 msec
+[ConDMsg] Initializing renderer...
+[Stage] R_LevelInit: Start
+[ConDMsg] Unable to load sky sky_urb01
+[Stage] UnserializeStaticProps - start
+[Stage] UnserializeModelDict
+[Stage] Load of models/st_props/gotic/static_trash basket003.mdl took 6.511 msec
+[Stage] Load of models/st_props/missile_stome/static_cratebig001.mdl took 1.247 msec
+[Stage] Load of models/st_props/the_frontier/static_toolbox001.mdl took 0.523 msec
+[Stage] Load of models/st_props/missile_stome/static_woodbox001.mdl took 0.747 msec
+[Stage] Load of models/st_props/the_frontier/static_woodbox.mdl took 0.552 msec
+[Stage] Load of models/st_props/frigiliana/static_carbreak001.mdl took 2.103 msec
+[Stage] Load of models/st_props/oldbrick/static_woodcart001.mdl took 0.461 msec
+[Stage] Load of models/st_props/gotic/static_streetlamp002.mdl took 0.551 msec
+[Stage] Load of models/st_props/forest/static_tree016.mdl took 1.465 msec
+[Stage] Load of models/st_props/middle_east/static_boxwrap001.mdl took 1.131 msec
+[Stage] Load of models/st_props/middle_east/static_boxwrap002.mdl took 0.395 msec
+[Stage] Load of models/st_props/gotic/static_barricade001.mdl took 0.697 msec
+[Stage] Load of models/st_props/gotic/static_streetlamp001.mdl took 0.895 msec
+[Stage] Load of models/st_props/gotic/static_distributor001.mdl took 0.438 msec
+[Stage] Load of models/st_props/gotic/static_distributor002.mdl took 0.422 msec
+[Stage] Load of models/st_props/middle_east/static_fiat001_breack.mdl took 1.570 msec
+[Stage] Load of models/st_props/missile_stome/static_light003.mdl took 1.323 msec
+[Stage] Load of models/st_props/middle_east/static_bus001.mdl took 1.706 msec
+[Stage] Load of models/st_props/middle_east/static_cbox001.mdl took 1.126 msec
+[Stage] UnserializeLeafList
+[Stage] UnserializeModels
+[Stage] UnserializeStaticProps - end
+[Stage] R_LevelInit: Finish
+[DevMsg] Couldn't find customization file 'materials/decals/spraylogo.vtf'.
+[DevMsg] Couldn't find customization file 'sound/player/jingle.wav'.
+[Stage] CClientState::SetSignonState: start 4
+[Stage] CClientState::SetSignonState: end 4
+[Stage] CClientState::SetSignonState: start 5
+[Stage] LevelInitPreEntity: start
+[Msg] --- Missing Vgui material sprites/radar_trans
+[Msg] --- Missing Vgui material ST_overviews/tdm_city_radar
+[Stage] Load of sprites/ar2_muzzle1.vmt took 0.888 msec
+[Stage] Load of sprites/muzzleflash4.vmt took 0.485 msec
+[Stage] Load of sprites/ar2_muzzle1b.vmt took 1.261 msec
+[Stage] Load of sprites/ar2_muzzle2b.vmt took 0.656 msec
+[Stage] Load of sprites/ar2_muzzle3b.vmt took 0.461 msec
+[Stage] Load of sprites/ar2_muzzle4b.vmt took 0.127 msec
+[Stage] Load of effects/combinemuzzle1.vmt took 0.282 msec
+[Stage] Load of effects/combinemuzzle2.vmt took 0.256 msec
+[Stage] Load of models/weapons/shell.mdl took 1.219 msec
+[Stage] Load of models/weapons/rifleshell.mdl took 1.212 msec
+[Stage] Load of models/weapons/shotgun_shell.mdl took 0.756 msec
+[Stage] Load of models/Shells/shell_9mm.mdl took 0.487 msec
+[Stage] Load of models/Shells/shell_57.mdl took 0.408 msec
+[Stage] Load of models/Shells/shell_12gauge.mdl took 0.693 msec
+[Stage] Load of models/Shells/shell_556.mdl took 0.457 msec
+[Stage] Load of models/Shells/shell_762nato.mdl took 0.432 msec
+[Stage] Load of models/Shells/shell_338mag.mdl took 0.419 msec
+[Stage] LevelInitPreEntity: end
+[Stage] CClientState::SetSignonState: end 5
+[Stage] CClientState::SetSignonState: start 6
+[Stage] CStaticPropMgr::PrecacheLighting - start
+[Stage] CStaticPropMgr::PrecacheLighting - end
+[DevMsg] Set Gravity 800.0 (0.250 tolerance)
+[Stage] Sound Loading time 0.0022
+[Stage] Model Loading time 0.8394
+[Stage]   Model Loading time studio 0.3053
+[Stage]     Model Loading time GetVCollide 0.0065 -sync
+[Stage]     Model Loading time GetVCollide 0.0006 -async
+[Stage]     Model Loading time GetVirtualModel 0.0000
+[Stage]     Model loading time Mod_GetModelMaterials only 0.0175
+[Stage]   Model Loading time world 0.5179
+[Stage]   Model Loading time sprites 0.0157
+[Stage]   Model Loading time meshes 0.0000
+[Stage] *** Map Load Complete
+[Stage] CClientState::SetSignonState: end 6
+[ConMsg] Redownloading all lightmaps
+[DevMsg] R_RedownloadAllLightmaps took 49.058 msec!
+[ConDMsg] OnApplyChange m_filter - No - No
+[ConDMsg] OnApplyChange m_pitch - No - No
+[ConDMsg] OnApplyChange sensitivity - No - No
+[ConDMsg] OnApplyChange +forward - No - No
+[ConDMsg] OnApplyChange +moveleft - No - No
+[ConDMsg] OnApplyChange +back - No - No
+[ConDMsg] OnApplyChange +moveright - No - No
+[ConDMsg] OnApplyChange +speed - No - No
+[ConDMsg] OnApplyChange +swalk - No - No
+[ConDMsg] OnApplyChange +jump - No - No
+[ConDMsg] OnApplyChange +duck - No - No
+[ConDMsg] OnApplyChange +attack - No - No
+[ConDMsg] OnApplyChange +reload - No - No
+[ConDMsg] OnApplyChange invprev - No - No
+[ConDMsg] OnApplyChange invnext - No - No
+[ConDMsg] OnApplyChange lastinv - No - No
+[ConDMsg] OnApplyChange drop - No - No
+[ConDMsg] OnApplyChange +attack2 - No - No
+[ConDMsg] OnApplyChange radio1 - No - No
+[ConDMsg] OnApplyChange radio2 - No - No
+[ConDMsg] OnApplyChange radio3 - No - No
+[ConDMsg] OnApplyChange slot10 - No - No
+[ConDMsg] OnApplyChange slot1 - No - No
+[ConDMsg] OnApplyChange slot2 - No - No
+[ConDMsg] OnApplyChange slot3 - No - No
+[ConDMsg] OnApplyChange slot4 - No - No
+[ConDMsg] OnApplyChange slot5 - No - No
+[ConDMsg] OnApplyChange slot6 - No - No
+[ConDMsg] OnApplyChange +use - No - No
+[ConDMsg] OnApplyChange nightvision - No - No
+[ConDMsg] OnApplyChange +showscores - No - No
+[ConDMsg] OnApplyChange impulse 100 - No - No
+[ConDMsg] OnApplyChange +minimapviewer - No - No
+[ConDMsg] OnApplyChange +minusradar - No - No
+[ConDMsg] OnApplyChange +plusradar - No - No
+[ConDMsg] OnApplyChange messagemode - No - No
+[ConDMsg] OnApplyChange hud_backpack_toggle - No - No
+[ConDMsg] OnApplyChange +voicerecord - No - No
+[ConDMsg] OnApplyChange displaymode - Yes - No
+[ConDMsg] OnApplyChange aspectmode - No - No
+[ConDMsg] OnApplyChange resolutions - No - No
+[ConDMsg] OnApplyChange r_rootlod - No - No
+[ConDMsg] OnApplyChange mat_picmip - No - No
+[ConDMsg] OnApplyChange mat_reducefillrate - No - No
+[ConDMsg] OnApplyChange mat_vsync - No - No
+[ConDMsg] OnApplyChange mat_colorcorrection - No - No
+[ConDMsg] OnApplyChange mat_motion_blur_enabled - No - No
+[ConDMsg] OnApplyChange mat_hdr_level - Yes - No
+[ConDMsg] OnApplyChange filteringmode - No - No
+[ConDMsg] OnApplyChange waterdetail - No - No
+[ConDMsg] OnApplyChange shadowdetail - No - No
+[ConDMsg] OnApplyChange antialiasing - No - No
+[ConDMsg] OnApplyChange mat_queue_mode - No - No
+[ConDMsg] OnApplyChange volume - No - No
+[ConDMsg] OnApplyChange Snd_MusicVolume - No - Yes
+[ConDMsg] OnApplyChange snd_legacy_surround - No - No
+[ConDMsg] OnApplyChange soundquality - No - No
+[ConDMsg] OnApplyChange Snd_Surround_Speakers - No - No
+[ConDMsg] OnApplyChange voice_modenable - No - No
+[ConDMsg] OnApplyChange voice_scale - No - No
+[ConDMsg] OnApplyChange MicrophoneVolume - No - No
+[ConDMsg] OnApplyChange MicBoost - No - No
+[ConDMsg] OnApplyChange cl_righthand - No - No
+[ConDMsg] OnApplyChange cl_sniper_accuracy_indicator - No - No
+[ConDMsg] OnApplyChange cl_crosshaircolor - No - No
+[ConDMsg] OnApplyChange cl_crosshair_drawoutline - No - No
+*** CLIENT DISCONNECT *** tinawag mula: core+0x8e6a0, core+0x49fd9, core+0x154be, core+0x48c9e, core+0x49511, core+0x54e9b, core+0x5503e, core+0x550e4, core+0xa017d, core+0x9feca, core+0x9ee36, core+0x9faf2
+[DevMsg]  0:Stopped sound ui\button_click.wav
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0289 seconds
+[Stage] Load of maps/ks_panel.bsp took 36.366 msec
+[DevWarning] Binding uncached material "__lobbybackground", artificially incrementing refcount
+[DevMsg] Loading virtual model for player/m_uniform_default.mdl
+[Stage] Load of models/player/m_uniform_default.mdl took 24.019 msec
+[Stage] Load of models/weapons/w_snip_awp2.mdl took 2.529 msec
+[Stage] Load of models/player/m_head.mdl took 25.751 msec
+[Stage] Load of models/player/head_boonie.mdl took 1.549 msec
+[Stage] Load of models/player/ulgool_gasmask_a.mdl took 1.972 msec
+[DevWarning] Binding uncached material "__lobbybackground", artificially incrementing refcount
+*** CLIENT DISCONNECT *** tinawag mula: core+0x8e6a0, core+0x49fa4, core+0x47be3, core+0x9c6fd, core+0x9fe68, core+0x9faf2, core+0x9fc0e
+[DevMsg]  0:Stopped sound *#music\sting_bgm2.mp3
+[DevMsg]  1:Stopped sound ui\button_click.wav
+[Stage] Map_LoadModel: Start
+[Stage]   Map_CheckForHDR
+[Stage]   CM_LoadMap
+[Stage]   CollisionBSPData_LoadTextures
+[Stage]   CollisionBSPData_LoadTexinfo
+[Stage]   CollisionBSPData_LoadLeafs
+[Stage]   CollisionBSPData_LoadLeafBrushes
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadBrushes
+[Stage]   CollisionBSPData_LoadBrushSides
+[Stage]   CollisionBSPData_LoadSubmodels
+[Stage]   CollisionBSPData_LoadPlanes
+[Stage]   CollisionBSPData_LoadAreas
+[Stage]   CollisionBSPData_LoadAreaPortals
+[Stage]   CollisionBSPData_LoadVisibility
+[Stage]   CollisionBSPData_LoadEntityString
+[Stage]   CollisionBSPData_LoadPhysics
+[Stage]   CollisionBSPData_LoadDispInfo
+[Stage]   Mod_LoadVertices
+[Stage]   Mod_LoadEdges
+[Stage]   Mod_LoadSurfedges
+[Stage]   Mod_LoadPlanes
+[Stage]   Mod_LoadOcclusion
+[Stage]   Mod_LoadTexdata
+[Stage]   Mod_LoadTexinfo
+[Stage]   Mod_LoadLighting
+[Stage]   Mod_LoadPrimitives
+[Stage]   Mod_LoadPrimVerts
+[Stage]   Mod_LoadPrimIndices
+[Stage]   Mod_LoadFaces
+[Stage]   Mod_LoadVertNormals
+[Stage]   Mod_LoadVertNormalIndices
+[Stage]   Mod_LoadLeafs
+[Stage]   Mod_LoadMarksurfaces
+[Stage]   Mod_LoadNodes
+[Stage]   Mod_LoadLeafWaterData
+[Stage]   Mod_LoadCubemapSamples
+[Stage]   OverlayMgr()->LoadOverlays
+[Stage]   Mod_LoadLeafMinDistToWater
+[Stage]   LUMP_CLIPPORTALVERTS
+[Stage]   LUMP_AREAPORTALS
+[Stage]   LUMP_AREAS
+[Stage]   Mod_LoadWorldlights
+[Stage]   Mod_LoadGameLumpDict
+[Stage]   Mod_LoadSubmodels
+[Stage]   SetupSubModels
+[Stage]   RecomputeSurfaceFlags
+[Stage]   Map_VisClear
+[Stage]   Map_SetRenderInfoAllocated
+[Stage] Map_LoadModel: Finish - loading took 0.0186 seconds
+[Stage] Load of maps/ks_panel.bsp took 19.847 msec
+!!! EXCEPTION 0xC0000005 ACCESS_VIOLATION [first-chance] sa 0xff474747
+    in-execute ang address 0xff474747
+    eip=ff474747 esp=00cfde28 edi=0ab322e4 esi=6dfdd20c ebx=6deddb70 edx=ff474747 ecx=093b37c0 eax=093b3900 ebp=00cfde78
+    tinawag mula: interface.dll+0x7a563, interface.dll+0x16d93a, interface.dll+0x10459d, interface.dll+0x16da0d, interface.dll+0x16d58f, interface.dll+0x16d6ea, interface.dll+0x16d755, ntdll.dll+0xb6b24, ntdll.dll+0x395d3, ntdll.dll+0x32458, ntdll.dll+0x32431, ntdll.dll+0x32a7a, ntdll.dll+0x3294d, ntdll.dll+0x32904, ntdll.dll+0x3ee78, AcGenral.dll+0x6f73e, core.dll+0x1a560c, core.dll+0x47cad, core.dll+0x9c6fd, core.dll+0x9fe68
+!!! EXCEPTION 0xC0000005 ACCESS_VIOLATION [SECOND-CHANCE (crash)] sa 0xff474747
+    in-execute ang address 0xff474747
+    eip=ff474747 esp=00cfde28 edi=0ab322e4 esi=6dfdd20c ebx=6deddb70 edx=ff474747 ecx=093b37c0 eax=093b3900 ebp=00cfde78
+    tinawag mula: interface.dll+0x7a563, interface.dll+0x16d93a, interface.dll+0x16da0d, interface.dll+0x16d58f, interface.dll+0x16d6ea, interface.dll+0x16d755, ntdll.dll+0xb6b24, ntdll.dll+0x395d3, ntdll.dll+0x32458, ntdll.dll+0x32431, ntdll.dll+0x32a7a, ntdll.dll+0x3294d, ntdll.dll+0x32904, ntdll.dll+0x3ee78, AcGenral.dll+0x6f73e, core.dll+0x1a560c, core.dll+0x47cad, core.dll+0x9c6fd, core.dll+0x9fe68, core.dll+0x9ee4c
+Nagsara ang game. (exit code 0xC0000005)

@@ -1,0 +1,286 @@
+--- entity_engine.attackonly.py	2026-12-21 10:48:01.205174676 +0000
++++ entity_engine.py	2026-12-21 10:48:01.217982601 +0000
+@@ -50,6 +50,7 @@
+ IN_MOVELEFT = 1 << 9
+ IN_MOVERIGHT = 1 << 10
+ IN_SPEED = 1 << 17  # shift walk
++IN_RELOAD = 1 << 13
+ 
+ FL_ONGROUND = 1 << 0
+ FL_DUCKING = 1 << 1
+@@ -133,7 +134,12 @@
+     ("v_pist_deagle", False, 0.3), ("v_pist_magnum44", False, 0.45), ("v_pist", False, 0.15),
+     ("v_shot_", False, 0.85),
+     ("v_smg_usas12", True, 0.2), ("v_smg_", True, 0.08), ("v_mach_", True, 0.09), ("v_rif", True, 0.1),
++    ("v_c4", False, 2.4), ("v_bomb", False, 1.8),
+ ]
++VM_DASH_ANIMS = True          # Left Shift while moving: enterdash -> dash -> leavedash
++VM_DASH_MIN_SPEED = 60.0      # units/s on the ground before it counts as dashing
++VM_RELOAD_ANIMS = True        # R key (animation only, the ammo count is not changed)
++VM_GRENADE_ANIMS = True       # left click holds the pin (pullpin), releasing it plays the throw, then the next one is drawn
+ VM_KNIFE_SLASH_SECONDS = 0.5  # left click, time before the next slash
+ VM_KNIFE_STAB_SECONDS = 1.0   # right click, time before the next stab
+ 
+@@ -163,19 +169,21 @@
+     return VM_ANIMS.get(key)
+ 
+ 
+-def _load_vm_attacks() -> Dict[str, Dict[str, List[Tuple[int, float]]]]:
+-    table: Dict[str, Dict[str, List[Tuple[int, float]]]] = {}
++def _load_vm_attacks() -> Dict[str, Dict[str, List[Tuple[int, float, bool]]]]:
++    """vm_attacks.json: {viewmodel: {kind: [[sequence, seconds, looping], ...]}}"""
++    table: Dict[str, Dict[str, List[Tuple[int, float, bool]]]] = {}
+     for k, v in _load_json("vm_attacks.json").items():
+         try:
+             table[str(k).lower()] = {
+-                kind: [(int(seq), float(secs)) for seq, secs in lst] for kind, lst in v.items() if lst
++                kind: [(int(e[0]), float(e[1]), bool(e[2]) if len(e) > 2 else False) for e in lst]
++                for kind, lst in v.items() if lst
+             }
+         except Exception:
+             print(f"[ENT !] vm_attacks.json: bad entry {k!r}")
+     return table
+ 
+ 
+-VM_ATTACKS: Dict[str, Dict[str, List[Tuple[int, float]]]] = _load_vm_attacks()
++VM_ATTACKS: Dict[str, Dict[str, List[Tuple[int, float, bool]]]] = _load_vm_attacks()
+ 
+ 
+ def _vm_key(v_mdl: str) -> str:
+@@ -183,7 +191,7 @@
+     return key[:-4] if key.endswith(".mdl") else key
+ 
+ 
+-def get_vm_attacks(v_mdl: str) -> Dict[str, List[Tuple[int, float]]]:
++def get_vm_attacks(v_mdl: str) -> Dict[str, List[Tuple[int, float, bool]]]:
+     return VM_ATTACKS.get(_vm_key(v_mdl), {})
+ 
+ 
+@@ -1167,6 +1175,12 @@
+         self.vm_attack_end_tick = 0   # tick when the current attack animation is over (then back to idle)
+         self.vm_next_attack_tick = 0  # tick when the next attack is allowed
+         self.vm_attack_rr = 0         # rotates through shoot1/shoot2/shoot3 and midslash1/midslash2
++        self.vm_action = ""           # "attack" | "reload" | "pin" | "throw" while a one-shot animation plays
++        self.vm_queue: List[Tuple[int, float]] = []  # next steps of a shotgun reload
++        self.vm_dash = 0              # 0 none, 1 enterdash, 2 dash, 3 leavedash
++        self.vm_dash_end_tick = 0
++        self.vm_gren = 0              # 0 none, 1 pin pulled (holding), 2 throwing
++        self.vm_shots = 0             # shots since the last reload, decides the number of shotgun shells
+         self.vm_probe_tick = 0
+         self.last_weapon_ent: Optional[int] = None
+         _a0 = get_vm_anim(self.weapons[0]["v_mdl"]) if self.weapons else None
+@@ -1217,6 +1231,12 @@
+         self.vm_parity = (self.vm_parity + 1) & 7
+         self.vm_attack_end_tick = 0
+         self.vm_next_attack_tick = 0
++        self.vm_action = ""
++        self.vm_queue = []
++        self.vm_dash = 0
++        self.vm_dash_end_tick = 0
++        self.vm_gren = 0
++        self.vm_shots = 0
+         if VM_PROBE:
+             self.vm_seq = 0
+             self.vm_draw_end_tick = 0
+@@ -1249,53 +1269,167 @@
+             if anim is not None:
+                 self.vm_seq = anim[0]
+                 self.vm_parity = (self.vm_parity + 1) & 7
+-        if self.vm_attack_end_tick and not self.vm_draw_end_tick and self.tick_base >= self.vm_attack_end_tick:
+-            # the shoot / slash / stab animation is over: back to idle
+-            self.vm_attack_end_tick = 0
+-            anim = get_vm_anim(self.weapons[self.active_weapon_idx]["v_mdl"])
+-            if anim is not None:
+-                self.vm_seq = anim[0]
+-                self.vm_parity = (self.vm_parity + 1) & 7
+ 
+-    def _play_vm_attack(self, kind: str, seq: int, secs: float, cooldown: float) -> None:
++    def _tick_count(self, secs: float) -> int:
++        return int(math.ceil(secs / self.TICK_INTERVAL))
++
++    def _vm_idle(self) -> None:
++        anim = get_vm_anim(self.weapons[self.active_weapon_idx]["v_mdl"])
++        if anim is not None:
++            self.vm_seq = anim[0]
++            self.vm_parity = (self.vm_parity + 1) & 7
++        self.vm_action = ""
++        self.vm_attack_end_tick = 0
++
++    def _vm_play(self, kind: str, seq: int, secs: float) -> None:
++        """Play a one-shot sequence; a new parity restarts it even if it is the same sequence number."""
+         self.vm_seq = seq
+-        self.vm_parity = (self.vm_parity + 1) & 7  # a new parity restarts the sequence, even if it is the same number
+-        self.vm_attack_end_tick = self.tick_base + int(math.ceil(secs / self.TICK_INTERVAL))
+-        self.vm_next_attack_tick = self.tick_base + int(math.ceil(cooldown / self.TICK_INTERVAL))
++        self.vm_parity = (self.vm_parity + 1) & 7
++        self.vm_action = kind
++        self.vm_attack_end_tick = self.tick_base + self._tick_count(secs)
+         if VM_ANIM_LOG:
+-            print(f"[VM ATTACK] {kind} seq={seq} {secs:.2f}s parity={self.vm_parity}")
++            print(f"[VM ANIM] {kind} seq={seq} {secs:.2f}s parity={self.vm_parity}")
++
++    def _vm_dash_play(self, stage: int, entry: Tuple[int, float, bool]) -> None:
++        seq, secs, looping = entry
++        self.vm_dash = stage
++        self.vm_seq = seq
++        self.vm_parity = (self.vm_parity + 1) & 7
++        # a looping sequence repeats on the client by itself, the others have to be restarted when they end
++        self.vm_dash_end_tick = 0 if (stage == 2 and looping) else self.tick_base + self._tick_count(secs)
++        if VM_ANIM_LOG:
++            print(f"[VM ANIM] dash stage {stage} seq={seq} {secs:.2f}s loop={looping}")
+ 
+     def _handle_attack(self, cmd: "UserCmd") -> None:
+-        """Recoil animation for guns, slash (left click) and stab (right click) for knives."""
++        """Viewmodel animations driven by the buttons: attack, reload, grenade, dash (Left Shift)."""
+         if not VM_ATTACK_ANIMS or VM_PROBE or self.vm_draw_end_tick:
+             return
+-        if self.tick_base < self.vm_next_attack_tick:
+-            return
+         v_mdl = self.weapons[self.active_weapon_idx]["v_mdl"]
+-        atk = get_vm_attacks(v_mdl)
+-        if not atk:
++        tbl = get_vm_attacks(v_mdl)
++        if not tbl:
+             return
+-        fire1 = bool(cmd.buttons & IN_ATTACK)
++        now = self.tick_base
++        buttons = cmd.buttons
++        fire1 = bool(buttons & IN_ATTACK)
+         fresh1 = fire1 and not (self.prev_buttons & IN_ATTACK)
+-        fire2 = bool(cmd.buttons & IN_ATTACK2)
+-        if _vm_key(v_mdl).startswith("v_knife"):
+-            if fire1 and atk.get("primary"):
+-                lst, cooldown, kind = atk["primary"], VM_KNIFE_SLASH_SECONDS, "slash"
+-            elif fire2 and atk.get("secondary"):
+-                lst, cooldown, kind = atk["secondary"], VM_KNIFE_STAB_SECONDS, "stab"
++        fire2 = bool(buttons & IN_ATTACK2)
++        fresh_r = bool(buttons & IN_RELOAD) and not (self.prev_buttons & IN_RELOAD)
++        key = _vm_key(v_mdl)
++        is_knife = key.startswith("v_knife")
++        is_gren = key.startswith("v_eq_") and VM_GRENADE_ANIMS
++
++        # 1. a one-shot animation has ended
++        if self.vm_attack_end_tick and now >= self.vm_attack_end_tick:
++            self.vm_attack_end_tick = 0
++            if self.vm_queue:  # next step of the shotgun reload
++                seq, secs = self.vm_queue.pop(0)
++                self._vm_play("reload", seq, secs)
++            elif self.vm_gren == 2:  # thrown: draw the next grenade
++                self.vm_gren = 0
++                self.vm_action = ""
++                self._begin_draw()
++                return
++            elif self.vm_gren == 1:
++                pass  # pin pulled: stay on the last frame until the button is released
+             else:
++                self._vm_idle()
++
++        # 2. grenades: left click = pull the pin, release = throw
++        if is_gren and tbl.get("pullpin") and tbl.get("throw"):
++            if self.vm_gren == 0 and fresh1:
++                self.vm_dash = 0
++                self.vm_gren = 1
++                seq, secs, _ = tbl["pullpin"][0]
++                self._vm_play("pin", seq, secs)
+                 return
+-        else:
+-            policy = get_fire_policy(v_mdl)
+-            if policy is None or not atk.get("primary"):
+-                return  # grenades, C4 ... not handled yet
+-            auto, cooldown = policy
+-            if not (fire1 if auto else fresh1):
++            if self.vm_gren == 1 and not fire1:
++                self.vm_gren = 2
++                seq, secs, _ = tbl["throw"][0]
++                self._vm_play("throw", seq, secs)
++                return
++            if self.vm_gren:
++                return
++
++        # a shotgun reload can be interrupted by shooting
++        if self.vm_action == "reload" and self.vm_queue and fire1:
++            self.vm_queue = []
++            self.vm_attack_end_tick = 0
++            self.vm_action = ""
++
++        # 3. reload (R)
++        if VM_RELOAD_ANIMS and fresh_r and self.vm_action != "reload" and not is_knife and not is_gren:
++            steps: List[Tuple[int, float]] = []
++            if tbl.get("reload_start"):
++                shells = max(1, min(self.vm_shots, int(self.weapons[self.active_weapon_idx].get("clip", 8) or 8)))
++                steps.append(tbl["reload_start"][0][:2])
++                if tbl.get("reload_insert"):
++                    steps += [tbl["reload_insert"][0][:2]] * shells
++                if tbl.get("reload_finish"):
++                    steps.append(tbl["reload_finish"][0][:2])
++            elif tbl.get("reload"):
++                steps.append(tbl["reload"][0][:2])
++            if steps:
++                first = steps.pop(0)
++                self.vm_queue = steps
++                self.vm_dash = 0
++                self.vm_shots = 0
++                self._vm_play("reload", first[0], first[1])
+                 return
+-            lst, kind = atk["primary"], "shoot"
+-        seq, secs = lst[self.vm_attack_rr % len(lst)]
+-        self.vm_attack_rr += 1
+-        self._play_vm_attack(kind, seq, secs, cooldown)
++
++        # 4. attack: guns shoot, knives slash (left click) and stab (right click)
++        if self.vm_action != "reload" and now >= self.vm_next_attack_tick:
++            lst = None
++            cooldown = 0.0
++            kind = ""
++            if is_knife:
++                if fire1 and tbl.get("primary"):
++                    lst, cooldown, kind = tbl["primary"], VM_KNIFE_SLASH_SECONDS, "slash"
++                elif fire2 and tbl.get("secondary"):
++                    lst, cooldown, kind = tbl["secondary"], VM_KNIFE_STAB_SECONDS, "stab"
++            elif not is_gren:
++                policy = get_fire_policy(v_mdl)
++                if policy is not None and tbl.get("primary"):
++                    auto, cooldown = policy
++                    if fire1 if auto else fresh1:
++                        lst, kind = tbl["primary"], "shoot"
++            if lst:
++                seq, secs, _ = lst[self.vm_attack_rr % len(lst)]
++                self.vm_attack_rr += 1
++                self.vm_shots += 1
++                self.vm_dash = 0
++                self.vm_next_attack_tick = now + self._tick_count(cooldown)
++                self._vm_play("attack", seq, secs)
++                return
++
++        # 5. dash (Left Shift while moving on the ground)
++        if VM_DASH_ANIMS and tbl.get("dash"):
++            speed = math.hypot(self.vel[0], self.vel[1])
++            want = bool(buttons & IN_SPEED) and speed > VM_DASH_MIN_SPEED and self.on_ground and not self.ducked
++            dash = tbl["dash"][0]
++            if want:
++                # shooting animations are cut by the dash, reload and throw are not
++                free = self.vm_action == "" or (self.vm_action == "attack" and now >= self.vm_next_attack_tick)
++                if self.vm_dash in (0, 3) and free:
++                    self.vm_action = ""
++                    self.vm_attack_end_tick = 0
++                    if tbl.get("enter_dash"):
++                        self._vm_dash_play(1, tbl["enter_dash"][0])
++                    else:
++                        self._vm_dash_play(2, dash)
++                elif self.vm_dash == 1 and now >= self.vm_dash_end_tick:
++                    self._vm_dash_play(2, dash)
++                elif self.vm_dash == 2 and self.vm_dash_end_tick and now >= self.vm_dash_end_tick:
++                    self._vm_dash_play(2, dash)
++            elif self.vm_dash in (1, 2):
++                if tbl.get("leave_dash"):
++                    self._vm_dash_play(3, tbl["leave_dash"][0])
++                else:
++                    self.vm_dash = 0
++                    self._vm_idle()
++            elif self.vm_dash == 3 and now >= self.vm_dash_end_tick:
++                self.vm_dash = 0
++                if self.vm_action == "":
++                    self._vm_idle()
+ 
+     def _simulate_step(self, cmd: UserCmd, dt: float) -> None:
+         want_duck = bool(cmd.buttons & IN_DUCK)

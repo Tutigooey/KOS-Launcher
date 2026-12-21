@@ -1,0 +1,28 @@
+ Volume in drive C has no label.
+ Volume Serial Number is 5AE0-AFB4
+
+ Directory of C:\KS_Work\Game\data
+
+12/16/2023  11:46 PM       320,444,927 audio.ksp
+04/08/2023  04:29 AM         1,214,355 audio2.ksp
+07/31/2020  12:07 PM               389 cache.ksp
+07/31/2020  12:07 PM       198,909,680 decals.ksp
+12/19/2023  04:49 AM        47,907,333 effects.ksp
+07/31/2020  12:07 PM       283,084,580 etc.ksp
+11/06/2020  03:50 AM       245,207,022 lobby.ksp
+12/18/2023  09:54 PM        20,789,010 lobby2.ksp
+12/20/2023  09:37 AM        24,171,615 localise.ksp
+12/19/2023  07:24 AM       121,757,652 overviews.ksp
+12/16/2023  11:52 PM       163,811,693 players.ksp
+07/31/2020  12:07 PM       103,844,962 props.ksp
+12/20/2023  10:09 AM         1,317,367 script.ksp
+02/20/2023  10:10 AM        43,986,688 ui.ksp
+12/19/2023  05:03 AM       238,985,099 weapons.ksp
+07/31/2020  12:07 PM       243,486,981 worlds.ksp
+04/04/2022  04:34 AM       278,937,648 worlds2.ksp
+12/19/2023  07:45 AM       264,349,147 worlds3.ksp
+              18 File(s)  2,602,206,148 bytes
+
+     Total Files Listed:
+              18 File(s)  2,602,206,148 bytes
+               0 Dir(s)  27,589,664,768 bytes free

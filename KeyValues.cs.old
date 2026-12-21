@@ -1,0 +1,51 @@
+using System.Globalization;
+using System.Text;
+using System.Text.RegularExpressions;
+
+// Listahan para sigurado ang pagkakasunod-sunod ng mga field
+class KV : List<(string Key, object Value)>
+{
+    public void Add(string key, object value) => Add((key, value));
+
+    // Gumagawa ng KeyValues text; ang KV sa loob ng KV ay nagiging sub-key
+    public string ToText(string name, int depth = 0)
+    {
+        string tab = new('\t', depth);
+        var sb = new StringBuilder($"{tab}\"{name}\"\n{tab}{{\n");
+        foreach (var (key, value) in this)
+        {
+            if (value is KV child)
+            {
+                sb.Append(child.ToText(key, depth + 1));
+                continue;
+            }
+            string text = Convert.ToString(value, CultureInfo.InvariantCulture) ?? "";
+            sb.Append($"{tab}\t\"{key}\"\t\t\"{text.Replace('"', '\'')}\"\n");
+        }
+        return sb.Append($"{tab}}}\n").ToString();
+    }
+}
+
+// Mga field na natanggap mula sa laro
+class Fields
+{
+    static readonly Regex Pattern =
+        new("""^\s*"([^"]*)"[ \t]+"(.*)"\s*$""", RegexOptions.Multiline);
+
+    readonly Dictionary<string, string> values = new();
+
+    public Fields(string text)
+    {
+        foreach (Match m in Pattern.Matches(text))
+            values[m.Groups[1].Value] = m.Groups[2].Value;
+    }
+
+    public string Text(string key, string fallback = "") =>
+        values.GetValueOrDefault(key, fallback);
+
+    public int Number(string key, int fallback = 0) =>
+        values.TryGetValue(key, out var s) &&
+        double.TryParse(s, NumberStyles.Float, CultureInfo.InvariantCulture, out var d)
+            ? (int)d
+            : fallback;
+}

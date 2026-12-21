@@ -1,0 +1,92 @@
+// ============================================================================
+// PATCH PARA SA GameServer.cs  (3 hakbang)
+// ============================================================================
+
+// ---- HAKBANG 1: PALITAN ang buong UniformByType ng ito ----
+static readonly string[] UniformByType =
+{
+    "m_uniform_default_usa", "m_uniform_default_usa", "m_uniform_default_usa",
+    "m_uniform_default_usa", "m_uniform_default_usa", "m_uniform_default_usa",
+    "m_uniform_smg_1", "m_uniform_machine_1", "m_uniform_classic_01",
+    "w_uniform_helen_1", "w_uniform_Mcamo01", "w_uniform_helen_2",
+};
+
+// ---- HAKBANG 2: BURAHIN ang TypeIdFor at ang SectionsByItemType, tapos ILAGAY ito sa halip ----
+
+// Uri ng item (G) ayon sa section. Galing sa shop_catalog_2023.json (nakumpirma).
+static int TypeIdBySection(string s) => s.ToLowerInvariant() switch
+{
+    "rifle" => 1, "shotgun" => 2, "sniperrifle" => 3, "smg" => 4,
+    "mg" => 5, "pistol" => 6, "knife" => 7, "bomb" => 8,
+    "uniform" => 10, "head" => 11, "ulgool" => 12,
+    "etc_skill" => 13,
+    "etc_function" or "share_function" or "share_function2" or "share_premiumservice" => 14,
+    _ => 1,
+};
+
+// HULA: ang nItemType ng mga button ay kapareho ng G. Kung walang lumabas, hindi ito ginagamit (ipinapakita lahat).
+static readonly Dictionary<int, string[]> SectionsByItemType = new()
+{
+    [1] = new[] { "rifle" },       [2] = new[] { "shotgun" },
+    [3] = new[] { "sniperrifle" }, [4] = new[] { "Smg" },
+    [5] = new[] { "Mg" },          [6] = new[] { "pistol" },
+    [7] = new[] { "knife" },       [8] = new[] { "bomb" },
+    [10] = new[] { "uniform" },    [11] = new[] { "head" },    [12] = new[] { "ulgool" },
+};
+
+// Gawing true para ipadala rin ang 3 flag (J, K, L) mula sa JSON. HULA pa ang kahulugan nila.
+const bool UseJsonFlags = false;
+
+static string NameOf(string key) => key.Substring(key.LastIndexOf('/') + 1);
+
+// ---- HAKBANG 3: PALITAN ang buong OnShop ng ito ----
+static async Task OnShop(Client c, Dictionary<string, string> f)
+{
+    string cat = Get(f, "chCategory");
+    int page = Math.Max(1, Num(f, "nPage", 1));
+    int itemType = Num(f, "nItemType");
+    Console.WriteLine($"  [shop] category={cat} page={page} itemType={itemType}");
+
+    var all = ShopCatalog.ByCategory.TryGetValue(cat, out var list)
+        ? list.Where(IsShopItem).ToList()
+        : new List<ShopCatalog.Item>();
+
+    // Salain ayon sa button. Kung walang matira, ipakita lahat para hindi mawalan ng laman.
+    if (SectionsByItemType.TryGetValue(itemType, out var sections))
+    {
+        var filtered = all.Where(it => sections.Contains(it.Section, StringComparer.OrdinalIgnoreCase)).ToList();
+        if (filtered.Count > 0) all = filtered;
+        else Console.WriteLine($"  [shop] walang item para sa itemType={itemType}; ipinapakita lahat");
+    }
+
+    int totalPages = Math.Max(1, (all.Count + ShopPageSize - 1) / ShopPageSize);
+    page = Math.Min(page, totalPages);
+    var items = all.Skip((page - 1) * ShopPageSize).Take(ShopPageSize).ToList();
+
+    var data = new Packet
+    {
+        { "nMsg", 39 }, { "nResult", 1 },
+        { "A", cat }, { "B", page }, { "C", totalPages }, { "D", items.Count },
+    };
+    for (int i = 0; i < items.Count; i++)
+    {
+        var it = items[i];
+        var info = ShopPrices.Find(cat, NameOf(it.Key));
+        int g = info?.Type ?? TypeIdBySection(it.Section);
+
+        data.Add($"E{i}", it.Key);
+        data.Add($"G{i}", g);
+        data.Add($"H{i}", it.Index);
+        data.Add($"I{i}", 1);                                     // HULA
+        data.Add($"J{i}", UseJsonFlags && info != null ? info.Flag1 : 0);
+        data.Add($"K{i}", UseJsonFlags && info != null ? info.Flag2 : 0);
+        data.Add($"L{i}", UseJsonFlags && info != null ? info.Flag3 : 0);
+        for (int j = 0; j < 7; j++)
+        {
+            int price = info != null ? (j < info.Prices.Length ? info.Prices[j] : -1)
+                                     : (j == 0 ? 500 : -1);
+            data.Add($"F{j}{i}", price);
+        }
+    }
+    await SendAsync(c, data);
+}
